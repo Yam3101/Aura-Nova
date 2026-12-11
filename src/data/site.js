@@ -1,5 +1,5 @@
 export const site = {
-	name: "Aura Nova",
+	name: "Aura Nova Hogar",
 	tagline: "Vivienda nueva para compra con Infonavit",
 	whatsapp: {
 		phoneE164: "529841002394",
