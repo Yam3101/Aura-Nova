@@ -65,8 +65,7 @@ export default function Home() {
 							Departamentos en venta en Playa del Carmen
 						</h1>
 						<p className="mt-4 text-base text-brand-muted sm:text-lg">
-							Aura Nova Hogar: departamentos residenciales en Quintana Roo
-							(Riviera Maya) con{" "}
+							Departamentos residenciales en Quintana Roo (Riviera Maya) con{" "}
 							<span className="font-semibold text-brand-fg">
 								crédito Infonavit
 							</span>
